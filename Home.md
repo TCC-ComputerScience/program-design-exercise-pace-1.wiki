@@ -1,1 +1,0 @@
-I think this is where we can decide a game plan.
